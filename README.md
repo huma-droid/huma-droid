@@ -1,56 +1,37 @@
-<div align="center">
+<p align="center">
+  <img src="./assets/hilab-banner.svg" alt="Huma Basheer — Scientific Software & Organic Chemistry" width="780" />
+</p>
 
-# Huma Basheer
+<p align="center">
+  <a href="#about">About</a> ·
+  <a href="#hi-lab">HI Lab</a> ·
+  <a href="#engineering-focus">Engineering Focus</a> ·
+  <a href="#stack">Stack</a>
+</p>
 
-**Computational Organic Chemistry · Scientific Software Engineering**
+## About
 
-*Architecting reproducible computational workflows from reaction stoichiometry to digital lab records.*
+I build scientific software for synthetic and computational organic chemistry—replacing ad-hoc spreadsheets and fragmented notes with deterministic, structured tools for reaction planning, stoichiometry, and laboratory recordkeeping.
 
-[![HI Lab](https://img.shields.io/badge/Flagship-HI%20Lab-0F172A?style=flat-square&logo=github&logoColor=white)](https://github.com/huma-droid/hi-lab-download)
-[![Focus](https://img.shields.io/badge/Focus-Computational%20Workflows%20%26%20ELN-047857?style=flat-square)](https://github.com/huma-droid/hi-lab-download)
+## HI Lab
 
-</div>
+**[HI Lab](https://github.com/huma-droid/hi-lab-download)** is my flagship TypeScript platform unifying three core pillars of bench-to-digital organic chemistry:
 
----
-
-### Computational Chemistry Workflow
-
-```mermaid
-flowchart LR
-    A["1. Reaction Input\n(Substrates · Reagents · Solvents)"] --> B["2. Stoichiometry Engine\n(Equivalence · Limiting Reactant · Yield)"]
-    B --> C["3. Scheme Builder\n(Structured Reaction Graph)"]
-    C --> D["4. Digital ELN\n(Audit Trail · Reproducible Record)"]
-```
-
-```text
-[Reactants + Conditions] ──▶ [Stoichiometric Solver] ──▶ [Reaction Scheme Engine] ──▶ [Reproducible ELN Output]
-```
-
----
-
-### Core Engineering & Research Pillars
-
-| Pillar | Computational Scope |
+| Module | Capability |
 | :--- | :--- |
-| **Stoichiometric Modeling** | Automated molar equivalence, limiting-reagent detection, and theoretical/isolated yield calculation |
-| **Reaction Scheme Architecture** | Structured, publication-grade reaction scheme generation with machine-readable metadata |
-| **Electronic Lab Notebooks (ELN)** | Traceable digital experiment records bridging benchtop synthesis and computational reproducibility |
-| **Type-Safe Scientific Systems** | Deterministic web-based scientific tooling engineered in TypeScript |
+| **Stoichiometry** | Automated molar equivalence, limiting-reactant resolution, and yield tracking |
+| **Scheme Builder** | Clean, publication-ready reaction schemes backed by structured chemical metadata |
+| **Electronic Lab Notebook** | Versioned experiment logs linking reagent preparation to final analytical outcomes |
 
----
+## Engineering Focus
 
-### Flagship Software
+- **Deterministic Calculations** — Reproducible stoichiometric math with zero silent rounding or hidden state.
+- **Structured Chemical Data** — Separating reaction semantics from visual layout so schemes remain machine-readable.
+- **Laboratory Usability** — Fast, type-safe web interfaces built for real-world synthetic chemistry workflows.
 
-| Project | Description | Stack | Link |
-| :--- | :--- | :--- | :--- |
-| **[HI Lab](https://github.com/huma-droid/hi-lab-download)** | Organic Chemistry Stoichiometry, Scheme Builder & ELN | TypeScript | [Download / Releases](https://github.com/huma-droid/hi-lab-download) |
+## Stack
 
----
-
-### Technical Stack
-
-![TypeScript](https://img.shields.io/badge/TypeScript-0F172A?style=flat-square&logo=typescript&logoColor=3178C6)
-![Python](https://img.shields.io/badge/Python-0F172A?style=flat-square&logo=python&logoColor=3776AB)
-![Cheminformatics](https://img.shields.io/badge/Cheminformatics-0F172A?style=flat-square)
-![Computational Workflows](https://img.shields.io/badge/Computational%20Workflows-0F172A?style=flat-square)
-![ELN Architecture](https://img.shields.io/badge/ELN%20Architecture-0F172A?style=flat-square)
+![TypeScript](https://img.shields.io/badge/TypeScript-090D16?style=flat-square&logo=typescript&logoColor=3178C6)
+![Python](https://img.shields.io/badge/Python-090D16?style=flat-square&logo=python&logoColor=3776AB)
+![Cheminformatics](https://img.shields.io/badge/Cheminformatics-090D16?style=flat-square)
+![ELN Systems](https://img.shields.io/badge/ELN%20Systems-090D16?style=flat-square)
