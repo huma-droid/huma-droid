@@ -11,15 +11,17 @@
 
 ## Research Focus
 
-Independent research bridging **computational chemistry** and **software engineering**—translating molecular geometry, reaction stoichiometry, and chemical scheme representation into clean, reliable, and intuitive tools for chemists.
+Independent research bridging **computational chemistry** and **software engineering**—designing clean, reliable, and intuitive software across molecular modeling, synthesis planning, cheminformatics, and laboratory workflows.
 
-<p align="center"><img src="./assets/molecular-workflow.svg" alt="Computational Chemistry Structures and Software App Builder" width="800" /></p>
+<p align="center">
+  <img src="./assets/molecular-workflow.svg" alt="Computational Chemistry Structures and Software App Builder" width="800" />
+</p>
 
 ## Core Areas
 
-- **Computational & Structural Chemistry** — Molecular geometry, reaction analysis, and reproducible computational pipelines.
-- **Stoichiometry & Reaction Representation** — Deterministic equivalence calculations and structured, machine-readable reaction scheme metadata.
-- **Digital Lab Recordkeeping** — Traceable electronic lab notebook (ELN) records connecting experimental planning with analytical outcomes.
+- **Computational & Structural Chemistry** — 3D molecular geometry, conformer analysis, and reproducible computational pipelines.
+- **Chemistry Software & App Builders** — Interactive builders for molecular structures, reaction schemes, stoichiometry, and chemical data workflows.
+- **Cheminformatics & Lab Systems** — Structured chemical metadata, analytical tooling, and traceable digital laboratory records.
 
 ## Projects
 
