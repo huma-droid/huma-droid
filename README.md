@@ -1,8 +1,8 @@
-<p align="center">
-  <img src="./assets/hilab-banner.svg" alt="Huma Basheer — Scientific Software & Organic Chemistry" width="780" />
-</p>
+# Huma Basheer
 
-<p align="center">
+**Computational Organic Chemistry · Scientific Software**
+
+<p>
   <a href="#about">About</a> ·
   <a href="#hi-lab">HI Lab</a> ·
   <a href="#engineering-focus">Engineering Focus</a> ·
@@ -31,7 +31,7 @@ I build scientific software for synthetic and computational organic chemistry—
 
 ## Stack
 
-![TypeScript](https://img.shields.io/badge/TypeScript-090D16?style=flat-square&logo=typescript&logoColor=3178C6)
-![Python](https://img.shields.io/badge/Python-090D16?style=flat-square&logo=python&logoColor=3776AB)
-![Cheminformatics](https://img.shields.io/badge/Cheminformatics-090D16?style=flat-square)
-![ELN Systems](https://img.shields.io/badge/ELN%20Systems-090D16?style=flat-square)
+![TypeScript](https://img.shields.io/badge/TypeScript-F1F5F9?style=flat-square&logo=typescript&logoColor=3178C6)
+![Python](https://img.shields.io/badge/Python-F1F5F9?style=flat-square&logo=python&logoColor=3776AB)
+![Cheminformatics](https://img.shields.io/badge/Cheminformatics-E0F2FE?style=flat-square&logoColor=0369A1)
+![ELN Systems](https://img.shields.io/badge/ELN%20Systems-D1FAE5?style=flat-square&logoColor=047857)
