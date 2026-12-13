@@ -13,6 +13,8 @@
 
 Independent research in computational chemistry, focused on molecular structure, reaction analysis, stoichiometry, and reproducible digital workflows for chemical research.
 
+<p align="center"><img src="./assets/molecular-workflow.svg" alt="Computational Molecular Workflow" width="800" /></p>
+
 ## Core Areas
 
 - **Computational & Structural Chemistry** — Molecular geometry, reaction analysis, and reproducible computational pipelines.
