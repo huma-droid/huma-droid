@@ -13,7 +13,7 @@
 
 Independent research bridging **computational chemistry** and **software engineering**—translating molecular geometry, reaction stoichiometry, and chemical scheme representation into clean, reliable, and intuitive tools for chemists.
 
-<p align="center"><img src="./assets/molecular-workflow.svg" alt="Computational Molecular Workflow" width="800" /></p>
+<p align="center"><img src="./assets/molecular-workflow.svg" alt="Computational Chemistry Structures and Software App Builder" width="800" /></p>
 
 ## Core Areas
 
