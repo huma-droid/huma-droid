@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/huma-droid/huma-droid/6bf2738/assets/header.svg" alt="Huma Basheer — Independent Researcher · Computational Chemistry" width="800" />
+  <img src="https://raw.githubusercontent.com/huma-droid/huma-droid/dc0ac2d/assets/header.svg" alt="Huma Basheer — Independent Researcher · Computational Chemistry" width="800" />
 </p>
 
 <p align="center"><em>Living life through molecules.</em></p>
