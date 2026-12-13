@@ -65,11 +65,11 @@
     </g>
   </g>
 
-  <!-- Semi-transparent Huma Basheer inside/over the big moving Histidine molecule -->
-  <text x="420" y="102" text-anchor="middle" fill="url(#nameGrad)" fill-opacity="0.72" stroke="#0f172a" stroke-opacity="0.35" stroke-width="1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="1.6">Huma Basheer</text>
+  <!-- Hollow transparent Huma Basheer inside/over the big moving Histidine molecule -->
+  <text x="420" y="102" text-anchor="middle" fill="none" stroke="url(#nameGrad)" stroke-width="1.8" stroke-linejoin="round" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="50" font-weight="800" letter-spacing="1.8">Huma Basheer</text>
 
   <!-- Subtitle & molecular bond underline -->
-  <text x="420" y="174" text-anchor="middle" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="1.8">INDEPENDENT RESEARCHER  ·  COMPUTATIONAL CHEMISTRY  ·  HISTIDINE (C₆H₉N₃O₂)</text>
+  <text x="420" y="174" text-anchor="middle" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="1.8">INDEPENDENT RESEARCHER  ·  COMPUTATIONAL CHEMISTRY</text>
   <line x1="150" y1="192" x2="690" y2="192" stroke="url(#bondGrad)" stroke-width="2" stroke-linecap="round"/>
   <circle cx="150" cy="192" r="3" fill="#0284c7"/>
   <circle cx="420" cy="192" r="3.5" fill="#0891b2"/>
