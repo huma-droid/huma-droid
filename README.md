@@ -2,6 +2,8 @@
   <img src="https://raw.githubusercontent.com/huma-droid/huma-droid/f30fed8/assets/header.svg" alt="Huma Basheer — Independent Researcher · Computational Chemistry" width="800" />
 </p>
 
+<p align="center"><em>Living life through molecules.</em></p>
+
 <p align="center">
   <a href="#research-focus">Research Focus</a> ·
   <a href="#core-areas">Core Areas</a> ·
