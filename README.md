@@ -1,8 +1,8 @@
-# Huma Basheer
+<p align="center">
+  <img src="./assets/header.svg" alt="Huma Basheer — Independent Researcher · Computational Chemistry" width="800" />
+</p>
 
-**Independent Researcher · Computational Chemistry**
-
-<p>
+<p align="center">
   <a href="#research-focus">Research Focus</a> ·
   <a href="#core-areas">Core Areas</a> ·
   <a href="#projects">Projects</a> ·
