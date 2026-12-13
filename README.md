@@ -2,12 +2,11 @@
 
 # Huma Basheer
 
-**Computational Organic Chemistry · Scientific Software Engineering · Jamia Hamdard**
+**Computational Organic Chemistry · Scientific Software Engineering**
 
 *Architecting reproducible computational workflows from reaction stoichiometry to digital lab records.*
 
 [![HI Lab](https://img.shields.io/badge/Flagship-HI%20Lab-0F172A?style=flat-square&logo=github&logoColor=white)](https://github.com/huma-droid/hi-lab-download)
-[![Affiliation](https://img.shields.io/badge/Affiliation-Jamia%20Hamdard-0369A1?style=flat-square)](https://github.com/huma-droid)
 [![Focus](https://img.shields.io/badge/Focus-Computational%20Workflows%20%26%20ELN-047857?style=flat-square)](https://github.com/huma-droid/hi-lab-download)
 
 </div>
