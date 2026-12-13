@@ -11,7 +11,7 @@
 
 ## Research Focus
 
-Independent research in computational chemistry, focused on molecular structure, reaction analysis, stoichiometry, and reproducible digital workflows for chemical research.
+Independent research bridging **computational chemistry** and **software engineering**—translating molecular geometry, reaction stoichiometry, and chemical scheme representation into clean, reliable, and intuitive tools for chemists.
 
 <p align="center"><img src="./assets/molecular-workflow.svg" alt="Computational Molecular Workflow" width="800" /></p>
 
