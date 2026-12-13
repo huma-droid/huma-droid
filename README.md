@@ -11,7 +11,7 @@
 
 ## Research Focus
 
-Independent research bridging **computational chemistry** and **software engineering**—designing clean, reliable, and intuitive software across molecular modeling, synthesis planning, cheminformatics, and laboratory workflows.
+Independent research in **computational chemistry**—building clean, reliable, and intuitive chemistry apps and digital tools across molecular modeling, synthesis planning, cheminformatics, and laboratory workflows.
 
 <p align="center">
   <img src="./assets/molecular-workflow.svg" alt="Computational Chemistry Structures and Software App Builder" width="800" />
