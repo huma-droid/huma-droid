@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 270" width="820" height="270" role="img" aria-label="Huma Basheer — 3D XYZ Computational Structures &amp; Scientific Software">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <!-- 3D Sphere shading gradients -->
+    <radialGradient id="atomC" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#94a3b8"/>
+      <stop offset="55%" stop-color="#475569"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </radialGradient>
+    <radialGradient id="atomN" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#67e8f9"/>
+      <stop offset="55%" stop-color="#0891b2"/>
+      <stop offset="100%" stop-color="#083344"/>
+    </radialGradient>
+    <radialGradient id="atomO" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#6ee7b7"/>
+      <stop offset="55%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#022c22"/>
+    </radialGradient>
+    <radialGradient id="atomH" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="65%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="820" height="270" rx="14" fill="url(#cardBg)" stroke="#1e293b" stroke-width="1.5"/>
+
+  <!-- Subtle coordinate grid in 3D structure viewport -->
+  <rect x="20" y="20" width="250" height="230" rx="10" fill="#0b1220" stroke="#1e293b" stroke-width="1"/>
+
+  <!-- 3D XYZ Coordinate Triad -->
+  <g transform="translate(46, 224)" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10">
+    <line x1="0" y1="0" x2="26" y2="0" stroke="#f43f5e" stroke-width="1.6"/>
+    <text x="30" y="3" fill="#f43f5e">X</text>
+    <line x1="0" y1="0" x2="0" y2="-26" stroke="#10b981" stroke-width="1.6"/>
+    <text x="-3" y="-30" fill="#10b981">Y</text>
+    <line x1="0" y1="0" x2="-16" y2="14" stroke="#38bdf8" stroke-width="1.6"/>
+    <text x="-26" y="21" fill="#38bdf8">Z</text>
+  </g>
+  <text x="196" y="40" fill="#64748b" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10">XYZ · 3D (Å)</text>
+
+  <!-- 3D Ball-and-Stick Molecular Structure (perspective tilted ring + functional groups) -->
+  <g transform="translate(148, 132)">
+    <!-- Back bonds -->
+    <line x1="-42" y1="-34" x2="12" y2="-50" stroke="#334155" stroke-width="4" stroke-linecap="round"/>
+    <line x1="12" y1="-50" x2="54" y2="-16" stroke="#475569" stroke-width="4.5" stroke-linecap="round"/>
+    <line x1="-42" y1="-34" x2="-66" y2="-58" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+    <line x1="12" y1="-50" x2="22" y2="-82" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- Back atoms -->
+    <circle cx="-66" cy="-58" r="6" fill="url(#atomH)"/>
+    <circle cx="22" cy="-82" r="6" fill="url(#atomH)"/>
+    <circle cx="-42" cy="-34" r="11" fill="url(#atomC)"/>
+    <circle cx="12" cy="-50" r="12" fill="url(#atomN)"/>
+
+    <!-- Mid bonds -->
+    <line x1="-42" y1="-34" x2="-52" y2="18" stroke="#475569" stroke-width="4.5" stroke-linecap="round"/>
+    <line x1="54" y1="-16" x2="42" y2="38" stroke="#64748b" stroke-width="5" stroke-linecap="round"/>
+    <line x1="54" y1="-16" x2="86" y2="-28" stroke="#475569" stroke-width="3.8" stroke-linecap="round"/>
+
+    <!-- Mid atoms -->
+    <circle cx="86" cy="-28" r="11" fill="url(#atomO)"/>
+    <circle cx="54" cy="-16" r="13" fill="url(#atomC)"/>
+    <circle cx="-52" cy="18" r="13" fill="url(#atomC)"/>
+
+    <!-- Front bonds -->
+    <line x1="-52" y1="18" x2="-6" y2="52" stroke="#64748b" stroke-width="5.5" stroke-linecap="round"/>
+    <line x1="42" y1="38" x2="-6" y2="52" stroke="#94a3b8" stroke-width="5.5" stroke-linecap="round"/>
+    <line x1="-6" y1="52" x2="-12" y2="86" stroke="#64748b" stroke-width="4" stroke-linecap="round"/>
+    <line x1="42" y1="38" x2="72" y2="62" stroke="#475569" stroke-width="3.5" stroke-linecap="round"/>
+    <line x1="-52" y1="18" x2="-82" y2="34" stroke="#475569" stroke-width="3.5" stroke-linecap="round"/>
+
+    <!-- Front atoms (largest for 3D depth) -->
+    <circle cx="-82" cy="34" r="7" fill="url(#atomH)"/>
+    <circle cx="72" cy="62" r="7" fill="url(#atomH)"/>
+    <circle cx="42" cy="38" r="14" fill="url(#atomC)"/>
+    <circle cx="-6" cy="52" r="15" fill="url(#atomO)"/>
+    <circle cx="-12" cy="86" r="8" fill="url(#atomH)"/>
+  </g>
+
+  <!-- Right: Clean Senior Computational Header & Module Summary -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
+    <text x="300" y="62" fill="#f8fafc" font-size="22" font-weight="700">Huma Basheer</text>
+    <text x="300" y="88" fill="#22d3ee" font-size="13">Computational Organic Chemistry · Scientific Software</text>
+
+    <line x1="300" y1="106" x2="788" y2="106" stroke="#1e293b" stroke-width="1"/>
+
+    <text x="300" y="138" fill="#cbd5e1" font-size="14"><tspan fill="#22d3ee">01</tspan>  3D Molecular Geometry &amp; XYZ Coordinates</text>
+    <text x="300" y="168" fill="#cbd5e1" font-size="14"><tspan fill="#10b981">02</tspan>  Reaction Stoichiometry &amp; Equivalence Engine</text>
+    <text x="300" y="198" fill="#cbd5e1" font-size="14"><tspan fill="#38bdf8">03</tspan>  Scheme Builder &amp; Electronic Lab Notebook (ELN)</text>
+
+    <rect x="300" y="224" width="488" height="4" rx="2" fill="#1e293b"/>
+    <rect x="300" y="224" width="340" height="4" rx="2" fill="url(#accent)"/>
+  </g>
+</svg>
