@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header.svg?v=2" alt="Huma Basheer — Independent Researcher · Computational Chemistry" width="800" />
+  <img src="https://raw.githubusercontent.com/huma-droid/huma-droid/f30fed8/assets/header.svg" alt="Huma Basheer — Independent Researcher · Computational Chemistry" width="800" />
 </p>
 
 <p align="center">
